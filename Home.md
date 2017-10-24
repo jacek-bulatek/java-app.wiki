@@ -1,2 +1,3 @@
-Welcome to the java-app wiki!
+# Welcome to the java-app wiki!
 
+## Project methodology
