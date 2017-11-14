@@ -1,6 +1,6 @@
 ## GitHub basic rules
 ### Branches naming ###
-Do not push directly to master or release branches. Push to your own, issue related branch, if you finish works on the issue, then create pull request with review request (as a base for pull request set current release branch).
+Do not push directly to master or release branches. Push to your own, task's related branch, when finish works on the task, create pull request with review request (as a base for pull request set current release branch).
 List of branches:
 * `master` - do not use it anymore
 * `POC` - current release branch
@@ -11,9 +11,9 @@ Development branches naming: `dev-<gitgub_user_name>-<clickup-task-id>`
 (ClickUp taks ID format is: `#<number>`)
 
 ### Commit messages ###
-Commit message shall contain:
+Commit message shall contains:
 
-1st line: [<clickup-task-id>] <clickup-task-title>
+1st line: [\<clickup-task-id\>] <clickup-task-title>
 
 next lines: Your description of works done
 
