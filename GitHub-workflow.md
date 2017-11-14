@@ -13,9 +13,14 @@ Development branches naming: `dev-<gitgub_user_name>-<clickup-task-id>`
 ### Commit messages ###
 Commit message shall contains:
 
-1st line: [\<clickup-task-id\>] <clickup-task-title>
+1st line: `[<clickup-task-id>] <clickup-task-title>`
 
 next lines: Your description of works done
+
+Example:
+Branch: `dev-jacek-bulatek-#va91`
+Commit message:
+`[#va91] Change switching level approach or add handle to the 'Back' buttons`
 
 ## GitHub workflow for issues excluding bugs
 
