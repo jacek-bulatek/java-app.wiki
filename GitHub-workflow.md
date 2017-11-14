@@ -17,10 +17,14 @@ Commit message shall contains:
 
 next lines: Your description of works done
 
-Example:
-Branch: `dev-jacek-bulatek-#va91`
+### Example ###
+Branch:
+
+    dev-jacek-bulatek-#va91
+
 Commit message:
-`[#va91] Change switching level approach or add handle to the 'Back' buttons`
+
+    [#va91] Change switching level approach or add handle to the 'Back' buttons
 
 ## GitHub workflow for issues excluding bugs
 
