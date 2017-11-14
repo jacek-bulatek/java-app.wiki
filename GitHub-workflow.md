@@ -7,6 +7,7 @@ List of branches:
 * `dev-*` - development branches used for current works
 
 Development branches naming: `dev-<gitgub_user_name>-<clickup-task-id>`
+
 (ClickUp taks ID format is: `#<number>`)
 
 ## GitHub workflow for issues excluding bugs
